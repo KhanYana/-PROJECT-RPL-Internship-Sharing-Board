@@ -1,0 +1,7 @@
+﻿
+node_modules/
+**/node_modules/
+_archive/
+.env
+**/.env
+.DS_Store
